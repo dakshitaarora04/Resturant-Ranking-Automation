@@ -1,0 +1,14 @@
+{
+  "italian": ["pizza", "margherita", "pasta", "risotto", "gnocchi", "trattoria", "pizzeria"],
+  "japanese": ["sushi", "sashimi", "ramen", "udon", "izakaya", "yakitori", "tempura", "maki"],
+  "mexican": ["taco", "burrito", "quesadilla", "taqueria", "al pastor", "enchilada", "salsa"],
+  "indian": ["biryani", "tandoori", "paneer", "masala", "thali", "dal", "kebab", "kathi"],
+  "bbq": ["bbq", "smokehouse", "brisket", "ribs", "pulled pork"],
+  "chinese": ["dim sum", "dumpling", "szechuan", "hot pot", "noodles", "bao", "hakka"],
+  "thai": ["pad thai", "tom yum", "som tam", "green curry"],
+  "middle_eastern": ["shawarma", "falafel", "hummus", "kebab", "mezze"],
+  "burger": ["burger", "cheeseburger", "fries", "patty", "buns"],
+  "vegan": ["vegan", "plant-based", "dairy-free"],
+  "vegetarian": ["vegetarian", "veg-only", "satvik"],
+  "seafood": ["oyster", "lobster", "crab", "seafood", "fish fry", "pomfret"]
+}
